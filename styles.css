@@ -227,56 +227,35 @@ a { color: inherit; text-decoration: none; }
 
 .card-arrow { font-weight: 600; white-space: nowrap; }
 
-/* Arena Airsoft — dark/orange treatment matching the app's own identity */
-.card-airsoft {
-  background: #1b1b1f;
-  color: #ffffff;
+/* VagaReal — paleta oficial do projeto (verde-azulado de confiança) */
+.card-vagareal {
+  background: #E3F2F0;
+  color: #0D0D0D;
+  border: 1px solid #B9DDD8;
 }
-.card-airsoft .card-date { color: #9a9aa2; }
-.card-airsoft .card-tool { background: rgba(255,255,255,0.1); color: #E58A24; }
-.card-airsoft .card-subtitle { color: #E58A24; }
-.card-airsoft p { color: #c9c9cf; }
-.card-airsoft .card-credit { color: #8a8a92; }
-.card-airsoft .card-arrow { color: #E58A24; }
+.card-vagareal .card-date { color: #5F6668; }
+.card-vagareal .card-tool { background: #ffffff; color: #026B61; }
+.card-vagareal .card-subtitle { color: #026B61; }
+.card-vagareal p { color: #4A5052; }
+.card-vagareal .card-credit { color: #5F6668; }
+.card-vagareal .card-arrow { color: #026B61; }
 
-/* Traço e Barro — Terra & Argila treatment matching the shop's own identity */
-.card-barro {
-  background: #F7F1E7;
-  color: #594337;
-  border: 1px solid #D9C6A8;
+.vr-preview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  align-items: center;
+  background: #F2F2F2;
+  border-radius: 20px;
+  padding: 24px;
 }
-.card-barro .card-date { color: #77644C; }
-.card-barro .card-tool { background: #EFE2CB; color: #A55840; }
-.card-barro .card-subtitle { color: #A55840; }
-.card-barro p { color: #776555; }
-.card-barro .card-credit { color: #8a7960; }
-.card-barro .card-arrow { color: #A55840; }
-
-/* ReVeste — paleta oficial do projeto (verde-floresta/terracota/sálvia) */
-.card-reveste {
-  background: #F7F4EF;
-  color: #242321;
-  border: 1px solid #DCE8DD;
+.vr-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.10);
 }
-.card-reveste .card-date { color: #5B564C; }
-.card-reveste .card-tool { background: #DCE8DD; color: #24543F; }
-.card-reveste .card-subtitle { color: #24543F; }
-.card-reveste p { color: #5B564C; }
-.card-reveste .card-credit { color: #716B5C; }
-.card-reveste .card-arrow { color: #24543F; }
-
-/* Papel & Afeto — Paleta 03 minimalismo delicado (verde-oliva/rosa queimado/bege rosado) */
-.card-papel {
-  background: #F7F4EF;
-  color: #302A26;
-  border: 1px solid #E9D9D0;
-}
-.card-papel .card-date { color: #6B5D53; }
-.card-papel .card-tool { background: #E9D9D0; color: #596747; }
-.card-papel .card-subtitle { color: #596747; }
-.card-papel p { color: #6B5D53; }
-.card-papel .card-credit { color: #8F7865; }
-.card-papel .card-arrow { color: #596747; }
 
 /* ---------- about ---------- */
 .about {

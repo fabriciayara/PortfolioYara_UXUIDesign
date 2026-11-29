@@ -1,11 +1,10 @@
 # Portfólio — Yara Fabricia
 
-Site de portfólio de UX/UI design, com os cases completos (pesquisa, decisões de design e testes de usabilidade).
+Site de portfólio de UX/UI design, com os estudos de caso (pesquisa, decisões de design e protótipo).
 
 ## Projetos
 
-- **Arena Airsoft** — app de organização de partidas de airsoft. Case completo: pesquisa com usuários reais, arquitetura de informação, UI e duas rodadas de teste de usabilidade. ([ver case](https://arenaairsoftapp.vercel.app/cases/arena-airsoft.html))
-- **Traço e Barro** — e-commerce de decoração artesanal. Case completo: personas, wireframes, protótipo navegável e identidade visual "Terra & Argila". ([ver case](https://tracoebarroloja.vercel.app/case.html))
+- **VagaReal** — app de vagas com selo "Vaga verificada" e linha do tempo da candidatura. Case conceitual: pesquisa com 50 avaliações de apps, proto-persona, fluxo, jornada, wireframes, mid-fi, hi-fi e protótipo navegável. ([ver case](https://vagareal.vercel.app) · [repositório](https://github.com/fabriciayara/VagaReal))
 
 ## Stack
 
@@ -16,4 +15,5 @@ HTML e CSS puro, sem framework. Deploy automático via [Vercel](https://vercel.c
 ```
 index.html              página inicial
 styles.css              estilos compartilhados
+img/                    prévias das telas dos cases
 ```
