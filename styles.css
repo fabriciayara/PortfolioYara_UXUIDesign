@@ -328,3 +328,17 @@ footer {
   .home-nav-social { order: 3; justify-content: center; }
   .projects { grid-template-columns: 1fr; }
 }
+
+/* Recolhe Aí — paleta do projeto (petróleo e folha) */
+.card-recolheai {
+  background: #E6F0EC;
+  color: #13201E;
+  border: 1px solid #BFD6CE;
+}
+.card-recolheai .card-date { color: #4F5D5A; }
+.card-recolheai .card-tool { background: #ffffff; color: #0F5C5C; }
+.card-recolheai .card-subtitle { color: #0F5C5C; }
+.card-recolheai p { color: #4F5D5A; }
+.card-recolheai .card-credit { color: #4F5D5A; }
+.card-recolheai .card-arrow { color: #0F5C5C; }
+.ra-preview { background: #F5F7F2; }
