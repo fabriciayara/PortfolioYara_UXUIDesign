@@ -342,3 +342,17 @@ footer {
 .card-recolheai .card-credit { color: #4F5D5A; }
 .card-recolheai .card-arrow { color: #0F5C5C; }
 .ra-preview { background: #F5F7F2; }
+
+/* Compra Certa — paleta do projeto (Economia Natural) */
+.card-compracerta {
+  background: #DCFCE7;
+  color: #17211B;
+  border: 1px solid #A7D9B5;
+}
+.card-compracerta .card-date { color: #4B5563; }
+.card-compracerta .card-tool { background: #ffffff; color: #14532D; }
+.card-compracerta .card-subtitle { color: #166534; }
+.card-compracerta p { color: #4B5563; }
+.card-compracerta .card-credit { color: #4B5563; }
+.card-compracerta .card-arrow { color: #166534; }
+.cc-preview { background: #F7F8F5; }
